@@ -15,7 +15,7 @@ Project Name - Wall painting machine
 |8|Do you need an Al detecter to detect and differentiate between walls and glasses?|Yes|Yes|-|-|
 |9|Do you need a constant power supply or battery system?|Battery System|Yes|-|-|
 |10|Do you need a solar energy recharging system?|Yes|-|Yes|-|
-|11|How much battery backup do want?|10 Hours||-|-|Yes|
+|11|How much battery backup is needed?|10 Hours||-|-|Yes|
 |12|Should it be portable or fixed?|Portable|Yes|-|-|
 |13|Should it have a spray system or roll system?|Spray|-|Yes|-|
 |14|
