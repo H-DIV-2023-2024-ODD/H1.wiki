@@ -17,7 +17,7 @@ Project Name - Wall painting machine
 |10|Do you need a solar energy recharging system?|Yes|-|Yes|-|
 |11|How much battery backup do want?|10 Hours||-|-|Yes|
 |12|Should it be portable or fixed?|Portable|Yes|-|-|
-|13|Should it have a spray system or roll system?|Spray|-|-|Yes|
+|13|Should it have a spray system or roll system?|Spray|-|Yes|-|
 |14|
 |15|
 
