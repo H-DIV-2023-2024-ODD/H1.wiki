@@ -18,7 +18,7 @@ Project Name - Wall painting machine
 |11|How much battery backup is needed?|10 hours|-|-|Yes|
 |12|Should it be portable or fixed?|Portable|Yes|-|-|
 |13|Should it have a spray system or roll system?|Spray|-|Yes|-|
-|14|
+|14|What should be the maximum dimensions of a wall machine can paint?|20 * 20 meters|-|-|Yes|
 |15|
 
 
