@@ -1,7 +1,4 @@
-Group No. - H1<br/>
-Name - Satyam Savarna<br/>
-Mentor Name - Prof. Niranjan Pattar<br/>
-Project Name - Wall painting machine
+Need Statement# 
 
 |Sr No.|    Questions     |    Answers   | Objective | Function | Constraint |
 |------|------------------|--------------|-----------|----------|------------|
