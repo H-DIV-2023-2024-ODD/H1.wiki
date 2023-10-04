@@ -17,7 +17,7 @@ A painting contractor needs a device which will help the manual painter to paint
 |11|How much battery backup is needed?|10 hours|-|-|Yes|
 |12|Should it be portable or fixed?|Portable|Yes|-|-|
 |13|Should it have a spray system or roll system?|Spray|-|Yes|-|
-|14|What should be the maximum dimensions of a wall machine can paint?|20 * 20 meters|-|-|Yes|
+|14|What should be the maximum dimensions of a wall machine can paint?|20 X 20 meters|-|-|Yes|
 |15|What should the dimensions of the machine?|0.5 ft X 0.5 ft X 0.5 ft|-|-|Yes|
  
 
