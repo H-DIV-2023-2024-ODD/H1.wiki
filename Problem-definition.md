@@ -5,7 +5,7 @@ A painting contractor needs a device which will help the manual painter to paint
 |Sr No.|    Questions     |    Answers   | Objective | Function | Constraint |
 |------|------------------|--------------|-----------|----------|------------|
 |1|What kind of wall painting machine do you want?|Semi-Automatic Machine|Yes|-|-|
-|2|What is your budget?|Rs. 15000|-|-|Yes|
+|2|What is your budget?|Rs. 3500|-|-|Yes|
 |3|What is quantity of paint it should store?|10 L|-|-|Yes|
 |4|How much should it weigh?|8 Kg|-|-|Yes|
 |5|Should the machine be user friendly?|Yes|Yes|-|-|
