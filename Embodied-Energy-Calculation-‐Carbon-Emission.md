@@ -18,7 +18,7 @@ Carbon Emission Calculation = 24 x 0.85 = 20.4 kg of CO2
 # Resources
 
 |S.No|Name of Part|Quantity|Material|Weight|Unit emboided energy MJ/m^3|Unit emboided energy MJ/KJ|Total emboided energy|
-|  ---  |     ----       |      ----        | ---|     ----  |   ---   | ---- |
+|---|---------|--------| ---|     ----  |   ---   | ---- |
 |01  |Base For Bot|01 |Acrylic Sheet|2.575 kg|
 |02|Gear plus rack|01 |Aluminium|0.53 kg|
 |03|Uppar part|01|PLastic|0.537 kg|
