@@ -32,3 +32,4 @@ Total current = 0.48 + 1.2 =1.68 A
 Power = 12 * 1.68=20.16 W
 
 ## So the total power consumption is 20.16 W 
+### So two adaptor of 12 V,2 A will be required
