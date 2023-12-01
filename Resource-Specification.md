@@ -25,7 +25,7 @@ So required motor is of 10 rpm
 |Component|Quantity|Current|Total Current|
 |---------|--------|-------|-------------------|
 |Arduino Mega 2560|1|400 mA|400 * 1.2 = 480 mA = 0.48 A|
-|DC MOTOR|2|500 mA|500 mA|500 * 1.2 *2=1200 mA=1.2 A|
+|DC MOTOR|2|500 mA|500 mA|1.2 A|
 
 Total current = 0.48 + 1.2 =1.68 A
 
