@@ -6,7 +6,7 @@ A painting contractor needs a device which will help the manual painter to paint
 |------|------------------|--------------|-----------|----------|------------|
 |1|What kind of wall painting machine do you want?|Semi-Automatic Machine|✓|-|-|
 |2|What is your budget?|Rs. 3500|-|-|✓|
-|3|What is quantity of paint it should store?|50ml|-|-|✓|
+|3|What is quantity of paint it should store?|100ml|-|-|✓|
 |4|How much should it weigh?|4.5Kg|-|-|✓|
 |5|Should the machine be user friendly?|Yes|✓|-|-|
 |6|Do you need a multiple colour function?|No|-|✓|-|
