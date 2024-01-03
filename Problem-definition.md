@@ -45,7 +45,7 @@ Design a Semi-automatic wall painting machine.The machine should be about 1ft*1f
 
 |S.No|Constraints from survey|Requirements|
 |----|------------------------|------------|
-|1|||
+|1|Amount of paint it should store|50 ml|
 |2|Weight of machine|Less than 4.5 kg|
 |3|Cost|Should not exceed Rs 3500|
 |4|Dimensions|1.5ft x 1.5ft x 1.5ft|
