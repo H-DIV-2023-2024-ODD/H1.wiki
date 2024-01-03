@@ -1,5 +1,4 @@
 Grup No: H1<br/>
-Name: Riya Patil<br/>
 Mentor Name: Prof.Niranjan Pattar<br/>
 Project Name: Wall painting machine
 
