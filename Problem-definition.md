@@ -1,7 +1,7 @@
 # Need Statement
 A painting contractor needs a device which will help the manual painter to paint the walls of tall buildings to avoid the risk of accidental death
 
-## Question and answers
+## Interaction between client and designer:-
 |Sr No.|    Questions     |    Answers   | Objective | Function | Constraint |
 |------|------------------|--------------|-----------|----------|------------|
 |1|What kind of wall painting machine do you want?|Semi-Automatic Machine|✓|-|-|
