@@ -40,7 +40,5 @@ A painting contractor needs a device which will help the manual painter to paint
 
 
 PROBLEM DEFINITION(1):-
-Design an automatic wall painting machine,which has an AI detector to automatically detect walls and glasses, which should be able to store 10L of paint. The machine should be able to paint the wall of dimension 20X20m and the budget should not exceed 15,000, it should have a battery backup of 10hr. It should be portable and user-friendly
-
-
+Design a Semi-automatic wall painting machine.The machine should be about 1ft*1ft*1ft and the budget should not exceed Rs.3500, It should be user friendly. It should not weigh more than 4.5kg. It should be controlled with an app.
 
