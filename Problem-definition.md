@@ -23,8 +23,8 @@ A painting contractor needs a device which will help the manual painter to paint
 ## Basic Survey And requirements
 |S.No|Observations from survey|Requirements|
 |----|------------------------|------------|
-|1|Type of machine|User Friendly|
-|2|Weight of machine|Easy to move|
+|1|Type of machine|Semi automatic|
+|2|Portability|Moveable|
 |3|Cost|It should not be costly|
 |4|Type of power suppy|Adaptor|
 
