@@ -12,12 +12,12 @@ A painting contractor needs a device which will help the manual painter to paint
 |6|Do you need a multiple colour function?|No|-|✓|-|
 |7|Do you want a unique design feature?|Yes|✓|-|-|
 |8|Should it have indicator for process completion?|No|-|✓|-|
-|9|How often does it needs maintenance?|Every 5 days|-|-|✓|
+|9|How often does it needs maintenance?|Every 2 days|-|-|✓|
 |10|Do you need a solar energy recharging system?|No|✓|-|-|
 |11|Do you need a sensor to detect walls and glass?|No|-||
 |12|Should it be portable or fixed?|Portable|✓|-|-|
 |13|Should it have a spray system or roll system?|Spray|-|✓|-|
-|14||-|-|Yes|
+|14|Should it be remote controlled?|Yes|-|-|✓|
 |15|What should the dimensions of the machine?|1.5 ft X 1.5 ft X 1.5 ft|-|-|✓|
  
 ## Basic Survey And requirements
