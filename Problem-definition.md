@@ -42,3 +42,12 @@ A painting contractor needs a device which will help the manual painter to paint
 PROBLEM DEFINITION(1):-
 Design a Semi-automatic wall painting machine.The machine should be about 1ft*1ft*1ft and the budget should not exceed Rs.3500, It should be user friendly. It should not weigh more than 4.5kg. It should be controlled with an app.
 
+
+|S.No|Constraints from survey|Requirements|
+|----|------------------------|------------|
+|1|Type of machine|User Friendly|
+|2|Weight of machine|Easy to move|
+|3|Cost|Should not exceed Rs 3500|
+|4|Type of power suppy|Adaptor|
+
+
