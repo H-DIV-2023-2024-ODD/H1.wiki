@@ -17,7 +17,7 @@ A painting contractor needs a device which will help the manual painter to paint
 |11|Do you need a sensor to detect walls and glass?|No|-||
 |12|Should it be portable or fixed?|Portable|✓|-|-|
 |13|Should it have a spray system or roll system?|Spray|-|✓|-|
-|14|Should it be remote controlled?|Yes|-|-|✓|
+|14|Should it be remote controlled?|Yes|✓|-|-|
 |15|What should the dimensions of the machine?|1.5 ft X 1.5 ft X 1.5 ft|-|-|✓|
  
 ## Basic Survey And requirements
@@ -45,9 +45,9 @@ Design a Semi-automatic wall painting machine.The machine should be about 1ft*1f
 
 |S.No|Constraints from survey|Requirements|
 |----|------------------------|------------|
-|1|Type of machine|User Friendly|
-|2|Weight of machine|Easy to move|
+|1|||
+|2|Weight of machine|Less than 4.5 kg|
 |3|Cost|Should not exceed Rs 3500|
-|4|Type of power suppy|Adaptor|
+|4|Dimensions|1.5ft x 1.5ft x 1.5ft|
 
 
