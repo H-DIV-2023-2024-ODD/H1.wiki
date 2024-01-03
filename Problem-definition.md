@@ -26,7 +26,7 @@ A painting contractor needs a device which will help the manual painter to paint
 |1|Type of machine|User Friendly|
 |2|Weight of machine|Easy to move|
 |3|Cost|Should not exceed Rs 3500|
-|4|Type of power suppy|Adapter|
+|4|Type of power suppy|Adaptor|
 
 
 
